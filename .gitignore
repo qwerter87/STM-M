@@ -1,0 +1,5 @@
+.millennium/lsp/
+
+/build/
+/dist/
+/backend/luatools_helper_data.lua
